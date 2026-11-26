@@ -22,6 +22,11 @@ function Shell() {
     </div></header>
     <Page />
     <footer className="foot"><p>RadResearch · {t('Free research tools for Radiology and medical imaging. Data stays in your browser. No patient data should be entered.')}</p></footer>
-  </>;
+  </>;<footer className="foot">
+  <p>RadResearch · {t('Free research tools for medical imaging. Data stays in your browser. No patient data should be entered.')}</p>
+  <p className="developer-credit">
+    Designed & Developed by <strong>Abdulrahman Osama Fathy</strong>
+  </p>
+</footer>
 }
 createRoot(document.getElementById('root')).render(<Provider><Shell /></Provider>);
